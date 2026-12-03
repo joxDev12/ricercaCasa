@@ -71,6 +71,8 @@ jobs:
         with:
           node-version: 22
       - run: node --test updater/tests/*.test.js
+      - name: Test release installer entry point without Docker
+        run: bash deployment/test-release-installer.sh
 
   docker:
     runs-on: ubuntu-latest
